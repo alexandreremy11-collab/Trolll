@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regarde ça vite !</title>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      min-height: 100%;
+      background: #000;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .page {
+      width: min(100%, 1100px);
+      min-height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 20px;
+      color: #ff2b20;
+      font-size: clamp(32px, 7vw, 78px);
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+    img {
+      display: block;
+      width: min(900px, 92vw);
+      max-height: 72vh;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+    p {
+      margin: 18px 0 0;
+      font-size: clamp(24px, 5vw, 52px);
+      font-weight: 900;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>REGARDE BIEN...</h1>
+    <img src="https://imagegen.openai.com/41fac85a-e957-495a-ad82-39e75cfdc19b" alt="Surprise">
+    <p>TROP TARD 😈</p>
+  </main>
+</body>
+</html>
